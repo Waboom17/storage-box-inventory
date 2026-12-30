@@ -2,7 +2,7 @@
   "BOX-001": {
     "name": "Fishing Gear",
     "location": "Sports & Recreation Room",
-    "category": "",
+    "category": "Sport & Recreation",
     "items": [
       {
         "name": "Reals",
@@ -23,7 +23,7 @@
   "BOX-002": {
     "name": "Bicycle Mounting Gear",
     "location": "Sports & Recreation Room",
-    "category": "",
+    "category": "Sport & Recreation",
     "items": [
       {
         "name": "SeaSuckers",
@@ -66,13 +66,20 @@
         "unit": "",
         "category": "Cycling",
         "notes": ""
+      },
+      {
+        "name": "QR update test",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": "Moved from Box Viewer row 36 in attached workbook"
       }
     ]
   },
   "BOX-003": {
     "name": "Bicycle Spares",
     "location": "Sports & Recreation Room",
-    "category": "",
+    "category": "Sport & Recreation",
     "items": [
       {
         "name": "Road Cycling helmet",
@@ -121,7 +128,7 @@
   "BOX-004": {
     "name": "Mounting Brackets",
     "location": "Garage (On Cupboard)",
-    "category": "",
+    "category": "Storage",
     "items": [
       {
         "name": "Brackets and hangers",
@@ -135,7 +142,7 @@
   "BOX-005": {
     "name": "Lights Outdoor and Camping",
     "location": "Garage (On Cupboard)",
-    "category": "",
+    "category": "Lights",
     "items": [
       {
         "name": "Stringer lights Outdoor",
@@ -170,7 +177,7 @@
   "BOX-006": {
     "name": "Straps and Tie Downs",
     "location": "Garage (On Cupboard)",
-    "category": "",
+    "category": "Ropes",
     "items": [
       {
         "name": "Ratchet straps",
@@ -191,7 +198,7 @@
   "BOX-007": {
     "name": "Bicycle Components",
     "location": "Laundry",
-    "category": "",
+    "category": "Sport & Recreation",
     "items": [
       {
         "name": "Rims",
@@ -226,7 +233,7 @@
   "BOX-008": {
     "name": "Car Parts",
     "location": "Laundry",
-    "category": "",
+    "category": "Cars",
     "items": [
       {
         "name": "Car Cover",
