@@ -1,0 +1,555 @@
+{
+  "BOX-001": {
+    "name": "Fishing Gear",
+    "location": "Sports & Recreation Room",
+    "category": "Sport & Recreation",
+    "items": [
+      {
+        "name": "Reals",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Fishing",
+        "notes": ""
+      },
+      {
+        "name": "Fishing tackel",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Fishing",
+        "notes": ""
+      }
+    ]
+  },
+  "BOX-002": {
+    "name": "Bicycle Mounting Gear",
+    "location": "Sports & Recreation Room",
+    "category": "Sport & Recreation",
+    "items": [
+      {
+        "name": "SeaSuckers",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Thule spares",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Specialized charger box",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "SRAM derailer",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Peddals",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Hydropak",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "QR update test",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": "Moved from Box Viewer row 36 in attached workbook"
+      }
+    ]
+  },
+  "BOX-003": {
+    "name": "Bicycle Spares",
+    "location": "Sports & Recreation Room",
+    "category": "Sport & Recreation",
+    "items": [
+      {
+        "name": "Road Cycling helmet",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Old tubes",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Old peddals",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Old brakes",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Loose spares",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Cycling shoes",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      }
+    ]
+  },
+  "BOX-004": {
+    "name": "Mounting Brackets",
+    "location": "Garage (On Cupboard)",
+    "category": "Storage",
+    "items": [
+      {
+        "name": "Brackets and hangers",
+        "qty": "Not recorded",
+        "unit": "",
+        "category": "DIY",
+        "notes": ""
+      }
+    ]
+  },
+  "BOX-005": {
+    "name": "Lights Outdoor and Camping",
+    "location": "Garage (On Cupboard)",
+    "category": "Lights",
+    "items": [
+      {
+        "name": "Stringer lights Outdoor",
+        "qty": 1,
+        "unit": "",
+        "category": "Lighting",
+        "notes": ""
+      },
+      {
+        "name": "Rope lights Outdoor/Caravaan",
+        "qty": 2,
+        "unit": "",
+        "category": "Lighting",
+        "notes": ""
+      },
+      {
+        "name": "Ball Lights Caravaan",
+        "qty": 2,
+        "unit": "",
+        "category": "Lighting",
+        "notes": ""
+      },
+      {
+        "name": "Caravaan Electrical cable",
+        "qty": 1,
+        "unit": "",
+        "category": "Caravaan",
+        "notes": ""
+      }
+    ]
+  },
+  "BOX-006": {
+    "name": "Straps and Tie Downs",
+    "location": "Garage (On Cupboard)",
+    "category": "Ropes",
+    "items": [
+      {
+        "name": "Ratchet straps",
+        "qty": 4,
+        "unit": "",
+        "category": "Travel",
+        "notes": ""
+      },
+      {
+        "name": "Ropes and straps",
+        "qty": 8,
+        "unit": "",
+        "category": "Travel",
+        "notes": ""
+      }
+    ]
+  },
+  "BOX-007": {
+    "name": "Bicycle Components",
+    "location": "Laundry",
+    "category": "Sport & Recreation",
+    "items": [
+      {
+        "name": "Rims",
+        "qty": 3,
+        "unit": "",
+        "category": "Cycling",
+        "notes": "BMX"
+      },
+      {
+        "name": "Fork",
+        "qty": 1,
+        "unit": "",
+        "category": "Cycling",
+        "notes": "BMX"
+      },
+      {
+        "name": "Mountain Bike Tyres",
+        "qty": 2,
+        "unit": "",
+        "category": "Cycling",
+        "notes": ""
+      },
+      {
+        "name": "Handle Bars",
+        "qty": 2,
+        "unit": "",
+        "category": "Cycling",
+        "notes": "BMX"
+      }
+    ]
+  },
+  "BOX-008": {
+    "name": "Car Parts",
+    "location": "Laundry",
+    "category": "Cars",
+    "items": [
+      {
+        "name": "Car Cover",
+        "qty": 2,
+        "unit": "",
+        "category": "Cars",
+        "notes": "86"
+      },
+      {
+        "name": "Header Unit",
+        "qty": 1,
+        "unit": "",
+        "category": "Cars",
+        "notes": "86"
+      },
+      {
+        "name": "Seat Belts",
+        "qty": 2,
+        "unit": "",
+        "category": "Cars",
+        "notes": "BMW"
+      },
+      {
+        "name": "Stearing Wheel",
+        "qty": 1,
+        "unit": "",
+        "category": "Cars",
+        "notes": "BMW"
+      },
+      {
+        "name": "Flicker Lights",
+        "qty": 2,
+        "unit": "",
+        "category": "Cars",
+        "notes": "BMW"
+      },
+      {
+        "name": "Stater motror",
+        "qty": 1,
+        "unit": "",
+        "category": "Cars",
+        "notes": "86"
+      },
+      {
+        "name": "Brake Pads",
+        "qty": 2,
+        "unit": "",
+        "category": "Cars",
+        "notes": "86"
+      },
+      {
+        "name": "Wheel Nuts",
+        "qty": 1,
+        "unit": "Set",
+        "category": "Cars",
+        "notes": "86"
+      },
+      {
+        "name": "Gear Lever Knob",
+        "qty": 1,
+        "unit": "",
+        "category": "Cars",
+        "notes": "BMW"
+      }
+    ]
+  },
+  "BOX-009": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-010": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-011": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-012": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-013": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-014": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-015": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-016": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-017": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-018": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-019": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-020": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-021": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-022": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-023": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-024": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-025": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-026": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-027": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-028": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-029": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-030": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-031": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-032": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-033": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-034": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-035": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-036": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-037": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-038": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-039": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-040": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-041": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-042": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-043": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-044": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-045": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-046": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-047": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-048": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-049": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  },
+  "BOX-050": {
+    "name": "Not assigned",
+    "location": "Not assigned",
+    "category": "",
+    "items": []
+  }
+}
